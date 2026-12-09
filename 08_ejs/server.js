@@ -41,8 +41,8 @@ app.get('/', (req, res) => {
   // レンダリング：タイトル、ショップ情報、ニュース、新作メニューをテンプレートに渡す
   // TODO 4: views/index.ejs を render() で表示する。テンプレートに title, shop, news, newItems を渡す
   // この行をコメントアウトして、res.render() を使うように修正する
-  res.send("app.get('/') の中を修正して views/index.ejs を render() で EJS で表示してください。");
-  // res.render('index', { title: 'トップ', shop, news, newItems });
+  // res.send("app.get('/') の中を修正して views/index.ejs を render() で EJS で表示してください。");
+  res.render('index', { title: 'トップ', shop, news, newItems });
 });
 
 // メニュー一覧
