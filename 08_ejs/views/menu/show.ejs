@@ -3,11 +3,8 @@
 <% if (item.isNew) { %><span>New</span><% } %>
 <p class="desc"><%= item.description %></p>
 
-<dl>
   <dt>カテゴリ</dt>
-  <dd>
-    <%= category.name %>
-  </dd>
+  <dd><%= category.name %></dd>
   <dt>本体価格</dt>
   <dd><%= item.price %>円</dd>
   <dt>税込（店内）</dt>
